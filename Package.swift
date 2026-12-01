@@ -20,13 +20,13 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "RTBSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0-beta2/RTBSDK.zip",
-            checksum: "1c7308b9f9081e20d40b8eed907691741a1f6c2181dca75daf45eafbdf7f0370"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0/RTBSDK.zip",
+            checksum: "efa111979e70a7bd61e50ce7a23f233c8ab3db30a51ea677f647fa28898abd6e"
         ),
         .binaryTarget(
             name: "OMSDK_Addapptr",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0-beta2/OMSDK_Addapptr.zip",
-            checksum: "ba16bdef570f7b01f7bf4d6b561be49ecb94863f7c1bcd81738723e14ef27b33"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/rtbsdk/ios/spm/1.12.0/OMSDK_Addapptr.zip",
+            checksum: "d10b39b5ae326c4a41f0525a82a4522011f0c557073fefb491891535c6a10a0b"
         ),
     ]
 )
